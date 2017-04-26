@@ -1,10 +1,10 @@
 ### Function: checkOpenFile 
 
-###Description:
+### Description:
 
 Checks if a file is open or not. If file not opens, the prompt will ask the user to open a file/folder depending on functionality requirement. 
 
-###Use Cases:
+### Use Cases:
 
 **Level Curve ColorAdjustment of all layers**
 
